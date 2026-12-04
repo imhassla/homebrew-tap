@@ -1,20 +1,20 @@
 class OpenAgent < Formula
   desc "Cost-ladder agentic CLI over OpenRouter"
   homepage "https://github.com/imhassla/open-agent"
-  version "0.20.0"
+  version "0.20.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/imhassla/open-agent/releases/download/v0.20.0/open-agent_0.20.0_darwin_arm64.tar.gz"
-      sha256 "d165d558150726fca6c156b5bb9ae2ba7c66a05edcc9d41fc93f6a8f9ff7d8b2"
+      url "https://github.com/imhassla/open-agent/releases/download/v0.20.1/open-agent_0.20.1_darwin_arm64.tar.gz"
+      sha256 "81cc5f955544804b85f99b995bcab218a02e06b21edaab31d911a0f25c6901bb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/imhassla/open-agent/releases/download/v0.20.0/open-agent_0.20.0_linux_amd64.tar.gz"
-      sha256 "195a400e39dfb3910514e4b50a917f7f4915cd714edd2681762e6c2cbc170b23"
+      url "https://github.com/imhassla/open-agent/releases/download/v0.20.1/open-agent_0.20.1_linux_amd64.tar.gz"
+      sha256 "3acdf3210f419c7907c10e15e1811b6937962a88cb59885f1479e57effd56b21"
     end
   end
 
